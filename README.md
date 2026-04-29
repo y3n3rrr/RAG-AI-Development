@@ -1,4 +1,4 @@
-# rag-app
+# A chatbot powered by OpenAI & RAG 
 
 A local-document Retrieval-Augmented Generation (RAG) application made with FastAPI, React, LangChain, FAISS, and OpenAI.
 
